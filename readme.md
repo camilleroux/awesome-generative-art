@@ -97,6 +97,7 @@ List of platforms where projects can be dropped
 - [Graphtoy](https://graphtoy.com/) - Great way to easily play with linear formulas.
 - [Snippets for art](https://snippets-js.vercel.app/) - A simple database interface for code snippets to use in generative art and procedural design.
 - [Turtletoy](https://turtletoy.net/) - Create generative plotter art using a minimalistic JavaScript Turtle graphics API.
+- [OKLab Vector Color-by-Number Kit](https://github.com/soler-yang/oklab-vector-cbn-kit) - Zero-dependency OKLab perceptual palette quantization and shared-arc vector SVG region toolkit powering [Play Color by Number](https://playcolorbynumber.com/).
 
 ## Code Editors
 
