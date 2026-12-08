@@ -95,6 +95,7 @@ List of platforms where projects can be dropped
 - [genart](https://github.com/camilleroux/genart-skill) - Claude Code plugin for long-form generative art, with platform constraint sheets, determinism checks and batch rendering.
 - [Gibber](https://gibber.cc/) - Live coding environment for audiovisual performance.
 - [Graphtoy](https://graphtoy.com/) - Great way to easily play with linear formulas.
+- [Mint Three.js Skills](https://github.com/mintdotgg/mint-threejs-skills) - MIT-licensed AI agent skills for building and debugging browser-based Three.js 3D scenes, GLB viewers, and 3D asset pipelines with Mint MCP.
 - [Snippets for art](https://snippets-js.vercel.app/) - A simple database interface for code snippets to use in generative art and procedural design.
 - [Turtletoy](https://turtletoy.net/) - Create generative plotter art using a minimalistic JavaScript Turtle graphics API.
 
